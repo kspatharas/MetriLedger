@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+*.db*
+*.sqlite*
+*.csv
+*.keystore
+*.jks
+.env*
+credentials.json

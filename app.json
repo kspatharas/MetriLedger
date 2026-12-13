@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "MetriLedger",
+    "slug": "metriledger",
+    "scheme": "metriledger",
+    "icon": "./assets/metriledger-icon.png",
+    "version": "0.5.11",
+    "plugins": ["expo-router", "expo-sqlite"],
+    "android": {
+      "package": "com.metriledger.app",
+      "versionCode": 21,
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/metriledger-icon.png",
+        "backgroundColor": "#0B3734"
+      }
+    }
+  }
+}
